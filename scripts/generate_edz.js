@@ -564,6 +564,19 @@ UGREEN: {
     zipTown: '43-190',
     state: 'POLSKA',
   },
+  AIGNEP: {
+    shortName: 'AIGNEP',
+    longName: 'Aignep S.p.A.',
+    name1: 'Aignep S.p.A.',
+    name2: 'Fluidity - Solenoid Valves & Fluid Power Components',
+    email: 'aignep.it@aignep.com',
+    phone: '+39 0365 896626',
+    note: '??_??@https://www.aignep.com;',
+    street: 'Via Don Giuseppe Bazzoli 34',
+    town: 'Bione (BS)',
+    zipTown: '25070',
+    state: 'ITALIA',
+  },
 };
 
 function buildManufacturerXml(mfgData) {
@@ -758,7 +771,13 @@ function generateEDZ(options) {
         .join('')
     : '';
 
-  const partXml = `<?xml version="1.0" encoding="utf-8" ?>\n<partsmanagement count="1" length-unit="mm" weight-unit="kg" type="EPLAN.PartsManagement" build="137.1">\n <part P_ARTICLE_PARTTYPE="1" P_ARTICLE_PARTNR="${partNr}" P_ARTICLE_TYPENR="${typeNr}" P_ARTICLE_ORDERNR="${orderNr}" P_ARTICLE_MANUFACTURER="${manufacturer}" P_ARTICLE_SUPPLIER="${manufacturer}" P_ARTICLE_PRODUCTTOPGROUP="${productTopGroup}" P_ARTICLE_PRODUCTGROUP="${productGroup}" P_ARTICLE_PRODUCTSUBGROUP="${productSubGroup}" P_ARTICLE_CRAFT_ELECTRICAL="${craftElectrical}" P_ARTICLE_CODELETTER="${codeLetter}" P_ARTICLE_WEIGHT="${weight}" P_ARTICLE_WIDTH="${width}" P_ARTICLE_HEIGHT="${height}" P_ARTICLE_DEPTH="${depth}" P_ARTICLE_MOUNTINGSPACE="${mountingSpace}"${picAttr}${extDocAttrs}${constructionAttr}${extraAttrsStr} P_ARTICLE_DESCR1="${descr1Str}" P_ARTICLE_DESCR2="${descr2Str}" P_ARTICLE_NOTE="${noteStr}" P_ARTICLE_DISCONTINUED="0" P_ARTICLE_IS_ACCESSORY="${isAccessory}" P_ARTICLE_EXTERNAL_PLACEMENT="0" P_ARTICLE_CAN_BE_LINED_UP="0" P_ARTICLE_PACKAGINGQUANTITY="1">\n${variantXml}\n </part>\n</partsmanagement>\n`;
+  const craftFluidAttrs = [
+    options.craftFluid !== undefined ? ` P_ARTICLE_CRAFT_FLUID="${options.craftFluid}"` : '',
+    options.craftPneumatics !== undefined ? ` P_ARTICLE_CRAFT_PNEUMATICS="${options.craftPneumatics}"` : '',
+    options.craftHydraulics !== undefined ? ` P_ARTICLE_CRAFT_HYDRAULICS="${options.craftHydraulics}"` : '',
+  ].join('');
+
+  const partXml = `<?xml version="1.0" encoding="utf-8" ?>\n<partsmanagement count="1" length-unit="mm" weight-unit="kg" type="EPLAN.PartsManagement" build="137.1">\n <part P_ARTICLE_PARTTYPE="1" P_ARTICLE_PARTNR="${partNr}" P_ARTICLE_TYPENR="${typeNr}" P_ARTICLE_ORDERNR="${orderNr}" P_ARTICLE_MANUFACTURER="${manufacturer}" P_ARTICLE_SUPPLIER="${manufacturer}" P_ARTICLE_PRODUCTTOPGROUP="${productTopGroup}" P_ARTICLE_PRODUCTGROUP="${productGroup}" P_ARTICLE_PRODUCTSUBGROUP="${productSubGroup}" P_ARTICLE_CRAFT_ELECTRICAL="${craftElectrical}"${craftFluidAttrs} P_ARTICLE_CODELETTER="${codeLetter}" P_ARTICLE_WEIGHT="${weight}" P_ARTICLE_WIDTH="${width}" P_ARTICLE_HEIGHT="${height}" P_ARTICLE_DEPTH="${depth}" P_ARTICLE_MOUNTINGSPACE="${mountingSpace}"${picAttr}${extDocAttrs}${constructionAttr}${extraAttrsStr} P_ARTICLE_DESCR1="${descr1Str}" P_ARTICLE_DESCR2="${descr2Str}" P_ARTICLE_NOTE="${noteStr}" P_ARTICLE_DISCONTINUED="0" P_ARTICLE_IS_ACCESSORY="${isAccessory}" P_ARTICLE_EXTERNAL_PLACEMENT="0" P_ARTICLE_CAN_BE_LINED_UP="0" P_ARTICLE_PACKAGINGQUANTITY="1">\n${variantXml}\n </part>\n</partsmanagement>\n`;
 
   // 4. Assemble files list for ZIP
   const zipFiles = [];
@@ -5667,6 +5686,62 @@ const CATALOG = {
 </partsmanagement>
 `,
   },
+
+  'AIGNEP.FL04F09225N0': {
+    partNr: 'AIGNEP.FL04F09225N0',
+    typeNr: '04F09225N0',
+    orderNr: 'FL04F09225N0',
+    manufacturer: 'AIGNEP',
+    productTopGroup: EPLAN_PRODUCT_TOP_GROUPS.FLUID_POWER, // 2 (Płyny / Fluid power)
+    productGroup: EPLAN_PRODUCT_GROUPS.FLUID_VALVES,     // 44 (Zawory hydrauliczne i pneumatyczne)
+    productSubGroup: EPLAN_PRODUCT_SUBGROUPS.GENERAL,    // 1 (Ogólne)
+    craftElectrical: 1,
+    craftFluid: 1,
+    craftPneumatics: 1,
+    craftHydraulics: 1,
+    codeLetter: 'Y',
+    isAccessory: 0,
+    weight: '0.914',   // kg (914 g bez cewki)
+    width: '95',       // mm (wymiar A wg Aignep / B wg Pneumat - długość korpusu)
+    height: '101.1',   // mm (wymiar B wg Aignep / C wg Pneumat - wysokość z trzpieniem)
+    depth: '65',       // mm (wymiar C wg Aignep / D wg Pneumat - szerokość pokrywy)
+    descr1: {
+      pl_PL: 'Zawór elektromagnetyczny membranowy 2/2 NO, G 1", NBR, DN25, mosiądz (bez cewki)',
+      en_US: '2/2-way NO servo-assisted diaphragm solenoid valve, G 1", NBR, DN25, brass (no coil)',
+      de_DE: '2/2-Wege-Membranmagnetventil NO vorgesteuert, G 1", NBR, DN25, Messing (ohne Spule)',
+    },
+    descr2: {
+      pl_PL: 'Seria 04F (04F09225N0 / FL04F09225N0), Kv 182,8 l/min, 0,15-9,5 bar (PN 25 bar), trzpień Ø10 mm',
+      en_US: 'Series 04F (04F09225N0 / FL04F09225N0), Kv 182.8 l/min, 0.15-9.5 bar (PN 25 bar), stem Ø10 mm',
+      de_DE: 'Serie 04F (04F09225N0 / FL04F09225N0), Kv 182,8 l/min, 0,15-9,5 bar (PN 25 bar), Ankerrohr Ø10 mm',
+    },
+    note: {
+      pl_PL: 'Zawór elektromagnetyczny membranowy 2/2-drogowy pośredniego działania (wspomagany serwo), normalnie otwarty (NO) marki Aignep serii Fluidity 04F (kod producenta: 04F09225N0, kod katalogowy Pneumat: FL04F09225N0). Korpus z mosiądzu CW617N, uszczelnienia NBR, trzpień, iglica i sprężyna ze stali nierdzewnej. Przyłącze gwintowane G 1" (ISO 228), przelot DN 25 mm, współczynnik przepływu Kv = 182,8 l/min (10,97 m³/h), maks. lepkość medium 25 cSt. Zakres ciśnienia różnicowego pracy: Pmin = 0,15 bar, Pmax = 9,5 bar (wg katalogu Aignep do 10 bar AC/DC), maks. ciśnienie wejściowe PN = 25 bar. Zakres temperatur medium: od -10 °C do +90 °C, temperatura otoczenia: od -10 °C do +80 °C. Media: woda, powietrze, nieagresywne ciecze i gazy, oleje mineralne, benzyna, olej napędowy i opałowy. Wersja dostarczana bez cewki (trzpień Ø 10 mm z nakrętką M8×1, moment 2,5 Nm ± 0,5; kompatybilne cewki Aignep serii SOL10 / SOL11). Wymiary: 95 × 101,1 × 65 mm, masa: 0,914 kg.',
+      en_US: '2/2-way Normally Open (NO) servo-assisted diaphragm solenoid valve by Aignep, Fluidity Series 04F (manufacturer code: 04F09225N0, distributor code: FL04F09225N0). Brass CW617N body, NBR diaphragm and seals, stainless steel armature tube, core, and spring. Threaded port connection G 1" (ISO 228), orifice DN 25 mm, flow coefficient Kv = 182.8 l/min (10.97 m³/h), max fluid viscosity 25 cSt. Operating differential pressure: Pmin = 0.15 bar, Pmax = 9.5 bar (up to 10 bar AC/DC per Aignep catalog), max allowable pressure PN = 25 bar. Medium temperature: -10 °C to +90 °C, ambient temperature: -10 °C to +80 °C. Compatible media: water, compressed air, neutral liquids and gases, mineral oils, petrol, diesel, heating oil. Supplied without solenoid coil (Ø 10 mm operator stem with M8×1 nut, tightening torque 2.5 Nm ± 0.5; compatible with Aignep SOL10 / SOL11 coils). Dimensions: 95 × 101.1 × 65 mm, net weight: 0.914 kg.',
+      de_DE: 'Vorgesteuertes 2/2-Wege-Membranmagnetventil in stromlos offener Ausführung (NO) von Aignep, Serie Fluidity 04F (Hersteller-Nr.: 04F09225N0, Bestell-Nr.: FL04F09225N0). Gehäuse aus Messing CW617N, Membrane/Dichtungen aus NBR, Ankerrohr, Kern und Feder aus Edelstahl. Gewindeanschluss G 1" (ISO 228), Nennweite DN 25 mm, Durchflusswert Kv = 182,8 l/min (10,97 m³/h), max. Viskosität 25 cSt. Differenzdruckbereich: Pmin = 0,15 bar, Pmax = 9,5 bar (bis 10 bar AC/DC lt. Aignep-Katalog), max. zulässiger Druck PN = 25 bar. Medientemperatur: -10 °C bis +90 °C, Umgebungstemperatur: -10 °C bis +80 °C. Medien: Wasser, Luft, neutrale Flüssigkeiten und Gase, Mineralöle, Benzin, Diesel, Heizöl. Lieferung ohne Magnetspule (Ankerrohr Ø 10 mm mit Mutter M8×1, Anzugsdrehmoment 2,5 Nm ± 0,5; kompatibel mit Aignep Spulen Serie SOL10 / SOL11). Abmessungen: 95 × 101,1 × 65 mm, Gewicht: 0,914 kg.',
+    },
+    characteristics: '2/2 NO, G1", DN25, NBR, Kv 182.8 l/min, 0.15-9.5 bar, PN25, Ø10mm (bez cewki)',
+    functionTemplates: [
+      {
+        connectionDesignation: '1\n2',
+        connectionDescription: '1 IN (G1)\n2 OUT (G1)',
+        functiondefcategory: '5100',
+        functiondefgroup: '1',
+        functiondefid: '4',
+        symbol: 'SPECIAL;0;0;0',
+        pos: 1,
+      },
+    ],
+    pictureRelPath: 'AIGNEP/FL04F09225N0.png',
+    pictureLocalPath: 'EDZ/AIGNEP/AIGNEP.FL04F09225N0/FL04F09225N0.png',
+    docs: [
+      {
+        relPath: 'AIGNEP/FL04F09225N0_datasheet.pdf',
+        localPath: 'EDZ/AIGNEP/AIGNEP.FL04F09225N0/FL04F09225N0_datasheet.pdf',
+      },
+    ],
+    outputEdzPath: 'EDZ/AIGNEP/AIGNEP.FL04F09225N0/AIGNEP.FL04F09225N0.edz',
+  },
 };
 
 // Aliases for convenient CLI usage
@@ -5826,6 +5901,11 @@ CATALOG['AS_M32I'] = CATALOG['ILME.AS M32I'];
 CATALOG['ILME.ASM32I'] = CATALOG['ILME.AS M32I'];
 CATALOG['ILME.AS-M32I'] = CATALOG['ILME.AS M32I'];
 CATALOG['ILME.AS_M32I'] = CATALOG['ILME.AS M32I'];
+
+CATALOG['FL04F09225N0'] = CATALOG['AIGNEP.FL04F09225N0'];
+CATALOG['04F09225N0'] = CATALOG['AIGNEP.FL04F09225N0'];
+CATALOG['AIGNEP.04F09225N0'] = CATALOG['AIGNEP.FL04F09225N0'];
+CATALOG['04F 09 2 25 N 0'] = CATALOG['AIGNEP.FL04F09225N0'];
 
 
 // Automatic execution: generate EDZ for any articles in CATALOG that are missing an EDZ file,
