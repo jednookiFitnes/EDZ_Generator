@@ -6,6 +6,8 @@ description: >-
 
 # EPLAN EDZ Generator Skill
 
+Before producing an article, apply [the field specification](../../rules/article-fields.md) and [the verification and delivery procedure](references/article-delivery.md).
+
 Ten skill służy do automatycznego generowania gotowych plików **`.edz`** (EPLAN Data Archive Zipped) na podstawie kart katalogowych produktów dla programu **EPLAN Electric P8**.
 
 ## 1. Konwencja struktury folderów w projekcie
@@ -13,7 +15,7 @@ Ten skill służy do automatycznego generowania gotowych plików **`.edz`** (EPL
   `EDZ/<Producent>/<Producent>.<NumerArtykułu>/` (np. `EDZ/SIE/SIE.5SG6206/`, `EDZ/RIT/RIT.5840600/`).
 * Wewnątrz folderu artykułu znajdują się karty katalogowe w formacie PDF, zdjęcia urządzenia oraz wygenerowany plik `.edz`.
 * Nazwa podfolderu artykułu jest jednocześnie numerem artykułu (`P_ARTICLE_PARTNR`).
-* **Folder roboczy na Pulpicie**: Każdy nowo wygenerowany plik `.edz` z bieżącego zapytania jest automatycznie kopiowany do aktywnego folderu `EDZ` na pulpicie użytkownika (`C:\Users\pswie\OneDrive - Trinitec\Pulpit\EDZ`).
+* **Folder roboczy na Pulpicie**: Każdy nowo wygenerowany plik `.edz` z bieżącego zapytania jest automatycznie kopiowany do aktywnego folderu `EDZ` na pulpicie użytkownika (np. `C:\Users\%USER%\OneDrive - Trinitec\Pulpit\EDZ`). `%USER%` oznacza bieżący profil Windows. Do raportu użyj rzeczywistej ścieżki podanej przez generator.
 * **BEZWZGLĘDNY ZAKAZ PRZYWRACANIA USUNIĘTYCH PLIKÓW NA PULPICIE**: Gdy użytkownik usunie pliki `.edz` z Pulpitu, oznacza to, że zostały zaimportowane lub nie są potrzebne. Nigdy nie przywracaj, nie uzupełniaj i nie kopiuj ponownie na Pulpit plików z poprzednich zapytań! Na Pulpit trafiają WYŁĄCZNIE artykuły wygenerowane w bieżącym zadaniu.
 * **Zakaz generowania paczek ZIP**: W projekcie nie generuje się już archiwów `.zip` (użytkownik pobiera pliki `.edz` bezpośrednio z projektu lub pulpitu).
 
