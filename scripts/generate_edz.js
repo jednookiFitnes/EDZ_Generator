@@ -5078,6 +5078,49 @@ const CATALOG = {
     ],
     outputEdzPath: 'EDZ/ILME/ILME.MAP 24.232/ILME.MAP 24.232.edz',
   },
+  'ILME.CLI 24': {
+    partNr: 'ILME.CLI 24',
+    typeNr: 'CLI 24',
+    orderNr: 'CLI 24',
+    manufacturer: 'ILME',
+    productTopGroup: 1, // Elektrotechnika (Electrical engineering)
+    productGroup: 4,   // Wtyki / Plugs
+    productSubGroup: 15, // Obudowa wtyku / Plug housing
+    craftElectrical: 1,
+    codeLetter: 'X',
+    isAccessory: 0,
+    weight: '0.127',    // kg (127 g)
+    width: '142.5',     // mm
+    height: '45.5',     // mm
+    depth: '45',        // mm
+    mountingSpace: '6483.75', // mm2 (142.5 * 45.5)
+    descr1: {
+      pl_PL: 'Obudowa tablicowa IL-BRID 24, 2 dźwignie ryglujące, rozmiar 104.27, IP66/IP69',
+      en_US: 'Bulkhead mounting housing IL-BRID 24, 2 locking levers, size 104.27, IP66/IP69',
+      de_DE: 'Anbaugehäuse IL-BRID 24, 2 Verriegelungsbügel, Baugröße 104.27, IP66/IP69',
+    },
+    descr2: {
+      pl_PL: 'CLI 24, seria IL-BRID, wielkość 24B, bez wlotu kablowego',
+      en_US: 'CLI 24, IL-BRID series, size 24B, without cable entry',
+      de_DE: 'CLI 24, IL-BRID Serie, Baugröße 24B, ohne Kabeleinführung',
+    },
+    note: {
+      pl_PL: 'Przemysłowa obudowa tablicowa (przepustowa) serii IL-BRID producenta I.L.M.E. SpA w rozmiarze 104.27 (wielkość 24B), bez wlotu kablowego w korpusie. Wyposażona w 2 dźwignie ryglujące z poliamidu PA z rdzeniem ze stali nierdzewnej. Odlew ciśnieniowy ze stopu aluminium malowany proszkowo w kolorze szarym RAL 7040, uszczelka NBR. Rozstaw otworów montażowych: 130 x 32 mm (otwory Ø 4.5 mm). Stopień ochrony: IP66 / IP69. Zakres temperatur pracy: od -40 °C do +125 °C. Zgodność z EN 61984, cURus (UL/CSA), CE, RoHS.',
+      en_US: 'Industrial bulkhead mounting housing of the IL-BRID series manufactured by I.L.M.E. SpA, size 104.27 (size 24B), without cable entry. Equipped with 2 locking levers made of polyamide PA with stainless steel core. Die-cast aluminum alloy body, powder-coated in grey RAL 7040, NBR gasket. Fixing hole pitch: 130 x 32 mm (Ø 4.5 mm). Degree of protection: IP66 / IP69. Operating temperature range: -40 °C to +125 °C. Compliant with EN 61984, cURus (UL/CSA), CE, RoHS.',
+      de_DE: 'Industrielles Anbaugehäuse der Serie IL-BRID von I.L.M.E. SpA, Größe 104.27 (Baugröße 24B), ohne Kabeleinführung. Ausgestattet mit 2 Verriegelungsbügeln aus Polyamid PA mit Edelstahlkern. Aluminiumdruckguss-Gehäuse pulverbeschichtet in Grau RAL 7040, NBR-Dichtung. Befestigungslochabstand: 130 x 32 mm (Ø 4.5 mm). Schutzart: IP66 / IP69. Betriebstemperaturbereich: -40 °C bis +125 °C. Konform nach EN 61984, cURus (UL/CSA), CE, RoHS.',
+    },
+    characteristics: 'Size 104.27, 2 levers, bulkhead mounting, IP66/IP69',
+    functions: [],
+    pictureRelPath: 'ILME/CLI 24.png',
+    pictureLocalPath: 'EDZ/ILME/ILME.CLI 24/CLI 24.png',
+    docs: [
+      {
+        relPath: 'ILME/CLI 24_datasheet.pdf',
+        localPath: 'EDZ/ILME/ILME.CLI 24/CLI 24_datasheet.pdf',
+      },
+    ],
+    outputEdzPath: 'EDZ/ILME/ILME.CLI 24/ILME.CLI 24.edz',
+  },
   'ILME.MAO 24.32': {
     partNr: 'ILME.MAO 24.32',
     typeNr: 'MAO 24.32',
@@ -5779,6 +5822,11 @@ CATALOG['MAO24.32'] = CATALOG['ILME.MAO 24.32'];
 CATALOG['MAO-24.32'] = CATALOG['ILME.MAO 24.32'];
 CATALOG['ILME.MAO24.32'] = CATALOG['ILME.MAO 24.32'];
 CATALOG['ILME.MAO-24.32'] = CATALOG['ILME.MAO 24.32'];
+CATALOG['CLI 24'] = CATALOG['ILME.CLI 24'];
+CATALOG['CLI24'] = CATALOG['ILME.CLI 24'];
+CATALOG['CLI-24'] = CATALOG['ILME.CLI 24'];
+CATALOG['ILME.CLI24'] = CATALOG['ILME.CLI 24'];
+CATALOG['ILME.CLI-24'] = CATALOG['ILME.CLI 24'];
 CATALOG['CM664'] = CATALOG['UGREEN.CM664'];
 CATALOG['15707'] = CATALOG['UGREEN.CM664'];
 CATALOG['UGR.CM664'] = CATALOG['UGREEN.CM664'];
