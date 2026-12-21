@@ -629,6 +629,26 @@ UGREEN: {
     zipTown: '25062',
     state: 'ITALIA',
   },
+  IIYAMA: {
+    shortName: 'IIYAMA',
+    longName: 'iiyama International B.V.',
+    name1: 'iiyama International B.V.',
+    street: 'Wijkermeerstraat 8',
+    town: 'Hoofddorp',
+    zipTown: '2131 HA',
+    state: 'NETHERLANDS',
+    note: '??_??@https://iiyama.com;',
+  },
+  ZEBRA: {
+    shortName: 'ZEBRA',
+    longName: 'Zebra Technologies Corporation',
+    name1: 'Zebra Technologies Corporation',
+    street: '3 Overlook Point',
+    town: 'Lincolnshire, IL',
+    zipTown: '60069',
+    state: 'USA',
+    note: '??_??@https://www.zebra.com;',
+  },
 };
 
 function buildManufacturerXml(mfgData) {
@@ -6442,6 +6462,80 @@ const CATALOG = {
     ],
     outputEdzPath: 'EDZ/BAL/BAL.BCC06F6/BAL.BCC06F6.edz',
   },
+  'IIYAMA.TF2415MC-B2': {
+    manufacturer: 'IIYAMA',
+    partNr: 'IIYAMA.TF2415MC-B2',
+    typeNr: 'TF2415MC-B2',
+    orderNr: 'TF2415MC-B2',
+    productTopGroup: '1',
+    productGroup: '26',
+    productSubGroup: '1',
+    codeLetter: 'P',
+    width: '575',
+    height: '347',
+    depth: '42.5',
+    mountingSpace: '199525',
+    weight: '5.8',
+    descr1: {
+      pl_PL: 'Monitor dotykowy Open Frame 23.8" Full HD PCAP 10-pkt, IP65 front, 12V DC',
+      en_US: '23.8" Open Frame Touch Monitor Full HD PCAP 10-point, IP65 front, 12V DC',
+      de_DE: '23.8" Open-Frame-Touchmonitor Full HD PCAP 10-Punkt, IP65 Front, 12V DC',
+    },
+    descr2: {
+      '??_??': 'ProLite TF2415MC-B2, 1920x1080 VA LED, HDMI/DP/VGA/USB',
+    },
+    note: {
+      pl_PL: 'Przemysłowy monitor dotykowy Open Frame 23.8" VA LED (1920x1080, 16:9). Jasność 350 cd/m2 (315 cd/m2 z dotykiem), kontrast 3000:1, kąty widzenia 178/178 st., czas reakcji 16 ms. Panel dotykowy PCAP 10-punktowy (HID) z funkcją Touch-Through-Glass do 6 mm, szkło hartowane 7H z powłoką anti-fingerprint. Wejścia: VGA, HDMI, DisplayPort, USB (dotyk), RJ45 (zewnętrzne OSD). Stopień ochrony IP65 od frontu z uszczelką piankową 8 mm, VESA 100x100 mm. Zasilanie 12V DC zewn., pobór mocy 21.7-24.4 W, temp. pracy 0..40 st. C, wymiary 575x347x42.5 mm, waga 5.8 kg.',
+      en_US: 'Industrial 23.8" Open Frame VA LED touch monitor (1920x1080, 16:9). Brightness 350 cd/m2 (315 cd/m2 with touch), contrast 3000:1, viewing angles 178/178 deg, response time 16 ms. 10-point PCAP touch (HID) with Touch-Through-Glass up to 6 mm, 7H hardened anti-fingerprint glass. Inputs: VGA, HDMI, DisplayPort, USB (touch), RJ45 (external OSD). IP65 front protection with 8 mm foam seal, VESA 100x100 mm. External 12V DC supply, power 21.7-24.4 W, operating temp. 0..40 deg C, dimensions 575x347x42.5 mm, weight 5.8 kg.',
+      de_DE: 'Industrieller 23.8" Open-Frame-VA-LED-Touchmonitor (1920x1080, 16:9). Helligkeit 350 cd/m2 (315 cd/m2 mit Touch), Kontrast 3000:1, Blickwinkel 178/178 Grad, Reaktionszeit 16 ms. Kapazitiver 10-Punkt-PCAP-Touch (HID) mit Touch-Through-Glass bis 6 mm, gehärtetes 7H-Glas mit Anti-Fingerprint-Beschichtung. Eingänge: VGA, HDMI, DisplayPort, USB (Touch), RJ45 (externes OSD). Schutzart IP65 frontseitig mit 8 mm Schaumstoffdichtung, VESA 100x100 mm. Externes 12V DC Netzteil, Leistungsaufnahme 21.7-24.4 W, Betriebstemperatur 0..40 Grad C, Abmessungen 575x347x42.5 mm, Gewicht 5.8 kg.',
+    },
+    pictureRelPath: 'IIYAMA/TF2415MC-B2.png',
+    pictureLocalPath: 'EDZ/IIYAMA/IIYAMA.TF2415MC-B2/TF2415MC-B2.png',
+    docs: [
+      {
+        relPath: 'IIYAMA/TF2415MC-B2_datasheet.pdf',
+        localPath: 'EDZ/IIYAMA/IIYAMA.TF2415MC-B2/TF2415MC-B2_datasheet.pdf',
+      },
+    ],
+    outputEdzPath: 'EDZ/IIYAMA/IIYAMA.TF2415MC-B2/IIYAMA.TF2415MC-B2.edz',
+  },
+  'ZEBRA.DS2278-SR7U2100PRW': {
+    manufacturer: 'ZEBRA',
+    partNr: 'ZEBRA.DS2278-SR7U2100PRW',
+    typeNr: 'DS2278-SR',
+    orderNr: 'DS2278-SR7U2100PRW',
+    productTopGroup: '1',
+    productGroup: '12',
+    productSubGroup: '1',
+    codeLetter: 'B',
+    width: '66',
+    height: '175',
+    depth: '90',
+    mountingSpace: '11550',
+    weight: '0.365',
+    descr1: {
+      pl_PL: 'Bezprzewodowy skaner kodów 1D/2D Bluetooth zestaw z bazą CR2278 i kablem USB',
+      en_US: 'Cordless 1D/2D Bluetooth Barcode Scanner Kit with CR2278 Cradle and USB Cable',
+      de_DE: 'Kabelloser 1D/2D Bluetooth-Barcodescanner-Kit mit CR2278 Basisstation und USB-Kabel',
+    },
+    descr2: {
+      '??_??': 'DS2278-SR Standard Range, Bluetooth 4.0 BLE, IP52, 5V DC',
+    },
+    note: {
+      pl_PL: 'Zestaw bezprzewodowego skanera kodów 1D/2D Zebra DS2278-SR (czarny) z bazą CR2278 i ekranowanym kablem USB. Technologia Area Imager PRZM, łączność Bluetooth 4.0 BLE klasa 2 (zasięg do 30 m), obsługiwane interfejsy: USB, RS232, Keyboard Wedge, RS485. Zasilanie 4.5-5.5V DC, akumulator Li-Ion 2400 mAh (do 84 h pracy). Stopień ochrony IP52, odporność na wielokrotne upadki z 1.5 m. Wymiary skanera 66x175x90 mm (0.214 kg), wymiary bazy CR2278 94x72x122 mm (0.151 kg), waga łączna 0.365 kg.',
+      en_US: 'Cordless 1D/2D barcode scanner kit Zebra DS2278-SR (black) with CR2278 presentation cradle and shielded USB cable. Area Imager PRZM technology, Bluetooth 4.0 BLE Class 2 (up to 30 m range), supported interfaces: USB, RS232, Keyboard Wedge, RS485. Power supply 4.5-5.5V DC, 2400 mAh Li-Ion battery (up to 84 h operation). IP52 sealing, 1.5 m drop specification. Scanner dimensions 66x175x90 mm (0.214 kg), CR2278 cradle 94x72x122 mm (0.151 kg), combined weight 0.365 kg.',
+      de_DE: 'Kabelloser 1D/2D-Barcodescanner-Kit Zebra DS2278-SR (Schwarz) mit CR2278 Basisstation und geschirmtem USB-Kabel. Area-Imager-PRZM-Technologie, Bluetooth 4.0 BLE Klasse 2 (bis 30 m Reichweite), Schnittstellen: USB, RS232, Keyboard Wedge, RS485. Spannungsversorgung 4.5-5.5V DC, 2400 mAh Li-Ion-Akku (bis 84 h Betrieb). Schutzart IP52, Fallschutz 1.5 m. Scanner-Abmessungen 66x175x90 mm (0.214 kg), CR2278 Basisstation 94x72x122 mm (0.151 kg), Gesamtgewicht 0.365 kg.',
+    },
+    pictureRelPath: 'ZEBRA/DS2278-SR7U2100PRW.png',
+    pictureLocalPath: 'EDZ/ZEBRA/ZEBRA.DS2278-SR7U2100PRW/DS2278-SR7U2100PRW.png',
+    docs: [
+      {
+        relPath: 'ZEBRA/DS2278-SR7U2100PRW_datasheet.pdf',
+        localPath: 'EDZ/ZEBRA/ZEBRA.DS2278-SR7U2100PRW/DS2278-SR7U2100PRW_datasheet.pdf',
+      },
+    ],
+    outputEdzPath: 'EDZ/ZEBRA/ZEBRA.DS2278-SR7U2100PRW/ZEBRA.DS2278-SR7U2100PRW.edz',
+  },
 };
 
 // Aliases for convenient CLI usage
@@ -6627,6 +6721,10 @@ CATALOG['R1.340.6530.0'] = CATALOG['WIE.SLS 6530'];
 CATALOG['SLS 6530'] = CATALOG['WIE.SLS 6530'];
 CATALOG['BCC06F6'] = CATALOG['BAL.BCC06F6'];
 CATALOG['BCC M435-0000-1A-000-51X475-000'] = CATALOG['BAL.BCC06F6'];
+CATALOG['TF2415MC-B2'] = CATALOG['IIYAMA.TF2415MC-B2'];
+CATALOG['ProLite TF2415MC-B2'] = CATALOG['IIYAMA.TF2415MC-B2'];
+CATALOG['DS2278-SR7U2100PRW'] = CATALOG['ZEBRA.DS2278-SR7U2100PRW'];
+CATALOG['DS2278-SR'] = CATALOG['ZEBRA.DS2278-SR7U2100PRW'];
 
 
 // Automatic execution: generate EDZ for any articles in CATALOG that are missing an EDZ file,
