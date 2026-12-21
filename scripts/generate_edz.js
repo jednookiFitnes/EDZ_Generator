@@ -6035,6 +6035,60 @@ const CATALOG = {
     ],
     outputEdzPath: 'EDZ/FES/FES.558338/FES.558338.edz',
   },
+  'FES.542236': {
+    partNr: 'FES.542236',
+    typeNr: 'VPPM-6L-L-1-G18-0L2H-A4N',
+    orderNr: '542236',
+    manufacturer: 'FES',
+    productTopGroup: EPLAN_PRODUCT_TOP_GROUPS.FLUID_POWER,  // 2
+    productGroup: EPLAN_PRODUCT_GROUPS.FLUID_VALVES,      // 44
+    productSubGroup: EPLAN_PRODUCT_SUBGROUPS.GENERAL,     // 1
+    craftElectrical: 1,
+    craftFluid: 1,
+    craftPneumatics: 1,
+    codeLetter: 'Y',
+    isAccessory: 0,
+    weight: '0.4',
+    width: '41.5',
+    height: '126.9',
+    depth: '65.5',
+    descr1: {
+      pl_PL: 'Zawór proporcjonalny regulacji ciśnienia VPPM-6L, 0.02-2 bar, G1/8, 4-20 mA, 24 V DC, LCD',
+      en_US: 'Proportional pressure regulator VPPM-6L, 0.02-2 bar, G1/8, 4-20 mA, 24 V DC, LCD',
+      de_DE: 'Proportional-Druckregelventil VPPM-6L, 0.02-2 bar, G1/8, 4-20 mA, 24 V DC, LCD',
+    },
+    descr2: {
+      pl_PL: 'Festo 542236, 380 l/min, wyjście NPN, złącze M12 8-pin, IP65',
+      en_US: 'Festo 542236, 380 l/min, NPN output, M12 8-pin connector, IP65',
+      de_DE: 'Festo 542236, 380 l/min, NPN-Ausgang, M12 8-polig, IP65',
+    },
+    note: {
+      pl_PL: 'Proporcjonalny regulator ciśnienia Festo VPPM-6L-L-1-G18-0L2H-A4N (nr kat. 542236), zakres regulacji 0.02-2 bar, ciśnienie zasilania 0-4 bar, przepływ nominalny 380 l/min, przyłącze G1/8, zasilanie 24 V DC (max 7 W), sygnał zadany i zwrotny 4-20 mA, wyjście NPN, podświetlany LCD, złącze M12 8-pin, IP65, wymiary 41.5 x 126.9 x 65.5 mm, masa 0.4 kg.',
+      en_US: 'Festo VPPM-6L-L-1-G18-0L2H-A4N proportional pressure regulator (order no. 542236), regulation range 0.02-2 bar, supply pressure 0-4 bar, nominal flow 380 l/min, G1/8 port, 24 V DC supply (max 7 W), 4-20 mA setpoint and feedback, NPN output, backlit LCD, M12 8-pin connector, IP65, dimensions 41.5 x 126.9 x 65.5 mm, weight 0.4 kg.',
+      de_DE: 'Festo Proportional-Druckregelventil VPPM-6L-L-1-G18-0L2H-A4N (Bestell-Nr. 542236), Regelbereich 0.02-2 bar, Versorgungsdruck 0-4 bar, Nenndurchfluss 380 l/min, Anschluss G1/8, 24 V DC (max. 7 W), Soll-/Istwert 4-20 mA, NPN-Ausgang, beleuchtetes LCD, M12 8-polig, IP65, Abmessungen 41.5 x 126.9 x 65.5 mm, Gewicht 0.4 kg.',
+    },
+    characteristics: '0.02-2 bar, G1/8, 4-20mA, 24V DC, NPN, M12 8-pin, LCD, IP65',
+    functionTemplates: [
+      {
+        connectionDesignation: '1\n2\n3\n4\n5\n6\n7\n8',
+        connectionDescription: 'Pin 1\nPin 2\nPin 3\nPin 4\nPin 5\nPin 6\nPin 7\nPin 8',
+        functiondefcategory: '5100',
+        functiondefgroup: '1',
+        functiondefid: '4',
+        symbol: 'SPECIAL;0;0;0',
+        pos: 1,
+      },
+    ],
+    pictureRelPath: 'FES/542236.png',
+    pictureLocalPath: 'EDZ/FES/FES.542236/542236.png',
+    docs: [
+      {
+        relPath: 'FES/542236_datasheet.pdf',
+        localPath: 'EDZ/FES/FES.542236/542236_datasheet.pdf',
+      },
+    ],
+    outputEdzPath: 'EDZ/FES/FES.542236/FES.542236.edz',
+  },
   'Wika.A-10': {
     partNr: 'Wika.A-10',
     typeNr: 'A-10',
@@ -6563,6 +6617,8 @@ CATALOG['IND40'] = CATALOG['NAVOKS.IND40'];
 CATALOG['IND40M'] = CATALOG['NAVOKS.IND40M'];
 CATALOG['558338'] = CATALOG['FES.558338'];
 CATALOG['VPPM-6L-L-1-G18-0L6H-A4P-C1'] = CATALOG['FES.558338'];
+CATALOG['542236'] = CATALOG['FES.542236'];
+CATALOG['VPPM-6L-L-1-G18-0L2H-A4N'] = CATALOG['FES.542236'];
 CATALOG['A-10'] = CATALOG['Wika.A-10'];
 CATALOG['7021020100'] = CATALOG['MWK.7021020100'];
 CATALOG['W0900300916'] = CATALOG['MWK.W0900300916'];
